@@ -15,11 +15,11 @@ Here is an overview of the schema. Primary keys are <ins>underlined</ins>.
 
 ### User
 
-Represents a user of Spackle. A user may own zero or more buinesses and zero or more auth tokens.
+Represents a user of Spackle. A user may own zero or more buinesses and have zero or more auth tokens.
 
 UserID* | First Name | Last Name | Username | Email | HashedPassword
 ---|---|---|---|---|---
-Unique ID to represent the user (**Primary Key**)| First name | Last Name | Username of the User | User's Email | A hashed version of the users password 
+Unique ID to represent the user (**Primary Key**). This will also be used as the salt for their password.| First name | Last Name | Username of the User. | User's Email | A hashed version of the user's password 
 
 ### AuthToken
 
