@@ -41,6 +41,6 @@ Unique ID -- **Primary Key**|This references the User table -- **Foreign key**|T
 
 Represents a business's portfolio on Spackle. A portfolio contains many items (images, videos, etc.) that showcase a business's work. Each item is related to one business.
 
-ItemID|BusinessID* | Title | Description | Content | Thumbnail
+ItemID* | BusinessID | Title | Description | Content | Thumbnail
 ---|---|---|---|---|---
 Unique key of the item **Primary Key**|Unique ID to the business -- **Foreign key**|The title of the item|The desciption of the item|The content of the item (Stored as a blob)| A thumbnail to the item
