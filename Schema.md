@@ -1,6 +1,6 @@
 # Schema
 
-Here is an overview of the schema. Primary keys are <ins>underlined</ins>.
+Here is an overview of the database schema. Primary keys are <ins>underlined</ins>.
 
 - User (<ins>UserID</ins>, First Name, Last Name, Username, Email, HashedPassword)
 
